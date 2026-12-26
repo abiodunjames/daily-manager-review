@@ -1,0 +1,4 @@
+# Your real registries: names, emails, 1:1 links. Never commit.
+references/*
+!references/*.example.md
+.DS_Store
